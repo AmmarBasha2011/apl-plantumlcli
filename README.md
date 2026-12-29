@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة plantumlcli للغة APL
 
 مكتبة plantumlcli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `plantumlcli`.
